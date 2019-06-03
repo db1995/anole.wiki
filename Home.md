@@ -1,1 +1,1 @@
-### Welcome to the anole wiki!
+Welcome to the anole wiki!
